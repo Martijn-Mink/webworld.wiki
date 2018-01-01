@@ -11,3 +11,8 @@ $ sudo useradd -m myuser
 $ sudo passwd myuser
 $ sudo usermod -s /bin/bash myuser
 ```
+
+# Next steps
+* Give users sudo rights
+* Create github account for server, and clone repo
+
