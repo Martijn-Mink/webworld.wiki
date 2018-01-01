@@ -1,7 +1,9 @@
 Welcome to the webworld wiki!
 
-# How to setup users on linux system
+# How to login to the server?
+Use putty, with the IP from Contabo.
 
+# How to setup users on linux system?
 See [here](https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubuntu). Perform the following steps
 
 ```bash
