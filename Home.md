@@ -4,8 +4,8 @@ Welcome to the webworld wiki!
 
 See [here](https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubuntu). Perform the following steps
 
-`bash
-sudo useradd -m myuser
-sudo passwd myuser
-sudo usermod -s /bin/bash myuser
-`
+```bash
+$ sudo useradd -m myuser
+$ sudo passwd myuser
+$ sudo usermod -s /bin/bash myuser
+```
