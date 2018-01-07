@@ -13,6 +13,11 @@ $ sudo usermod -s /bin/bash sander
 $ sudo adduser sander sudo
 ```
 
+# How do I setup the production enviroment up on the server
+
+* $ sudo apt install apache2
+
+
 # Next steps
 * Give users sudo rights
 * Create github account for server, and clone repo
