@@ -7,9 +7,10 @@ Use putty, with the IP from Contabo.
 See [here](https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubuntu). Perform the following steps
 
 ```bash
-$ sudo useradd -m myuser
-$ sudo passwd myuser
-$ sudo usermod -s /bin/bash myuser
+$ sudo useradd -m sander
+$ sudo passwd sander
+$ sudo usermod -s /bin/bash sander
+$ sudo adduser sander sudo
 ```
 
 # Next steps
