@@ -19,6 +19,7 @@ $ sudo apt install apache2
 ```
 
 # Next steps
-* Give users sudo rights
+* Bast practice web security
 * Create github account for server, and clone repo
+* Setup rights for /var/www/html
 
