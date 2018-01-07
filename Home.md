@@ -14,9 +14,9 @@ $ sudo adduser sander sudo
 ```
 
 # How do I setup the production enviroment up on the server
-
-* $ sudo apt install apache2
-
+```bash
+$ sudo apt install apache2
+```
 
 # Next steps
 * Give users sudo rights
