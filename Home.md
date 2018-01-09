@@ -26,7 +26,7 @@ See also [here](https://askubuntu.com/questions/162866/correct-permissions-for-v
 ```bash
 $ sudo chgrp -R builders /var/www
 ```
-For files, mode should be 664 or `rw-rw-r--`, and for directories 775 or `rwxrwxr-x`. Then, set the group mode for the directories to `rwxs`, i.e., set an additional `s`. Here, `x` is needed to search the directory, and `s` is needed so that new files and directories have the same permissions.
+For non-executable files the mode should be 664 or `rw-rw-r--`, for executable files the mode should be 774 or `rwxrwxr--`, and for directories 775 or `rwxrwxr-x`. Then, set the group mode for the directories to `rwxs`, i.e., set an additional `s`. Here, `x` is needed to search the directory, and `s` is needed so that new files and directories have the same permissions.
 ```bash
 $ find /var/www -type d | sudo xargs chmod g=rwxs
 ```
