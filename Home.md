@@ -26,11 +26,11 @@ See also [here](https://askubuntu.com/questions/162866/correct-permissions-for-v
 ```bash
 $ sudo chgrp -R builders /var/www
 ```
-Then, set the mode for the directories to `rwxs`. Here, `x` is needed to search the directory, and `s` is needed so that new files and directories have the same permissions. Set the mode for files to `rwx`.
+Then, set the mode for the directories to `rwxs`. Here, `x` is needed to search the directory, and `s` is needed so that new files and directories have the same permissions.
 ```bash
 $ find /var/www -type d | sudo xargs chmod g=rwxs
-$ find /var/www -type f | sudo xargs chmod g=rwx
 ```
+For files, set permissions `rwx` or `rw` depending on if the file needs to be executable.
 
 ### How do I setup the production enviroment up on the server
 ```bash
