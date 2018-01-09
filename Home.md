@@ -13,6 +13,13 @@ $ sudo usermod -s /bin/bash sander
 $ sudo adduser sander sudo
 ```
 
+Next, we set up a group for shared folder permissions
+```bash
+$ sudo groupadd builders
+$ sudo usermod -a -G builders sander
+```
+Each file and directory had an owner and a group, for which the permissions can be set. The owner is the first name in the `ll` output, and the group the second. The group permissions hold for all group members.
+
 ### How do I setup the production enviroment up on the server
 ```bash
 $ sudo apt install apache2
