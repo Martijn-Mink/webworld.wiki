@@ -11,6 +11,8 @@ $ sudo useradd -m sander
 $ sudo passwd sander
 $ sudo usermod -s /bin/bash sander
 $ sudo adduser sander sudo
+$ su - sander
+$ whoami
 ```
 Note that you can not use `sudo` for an account that has not been added to the sudoers group. Next, we set up a group for shared folder permissions
 ```bash
