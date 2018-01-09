@@ -19,7 +19,7 @@ Note that you can not use `sudo` for an account that has not been added to the s
 $ sudo groupadd builders
 $ sudo usermod -a -G builders sander
 ```
-Each file and directory had an owner and a group, for which the permissions can be set. The owner is the first name in the `ll` output, and the group the second. The group permissions hold for all group members.
+Each file and directory has an owner and a group, for which the permissions can be set. The owner is the first name in the `ll` output, and the group the second. The group permissions hold for all group members. The members in each group can be found in `/etc/group`.
 
 ### How do I setup the production enviroment up on the server
 ```bash
