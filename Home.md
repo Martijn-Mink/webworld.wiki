@@ -14,12 +14,23 @@ $ sudo adduser sander sudo
 $ su - sander
 $ whoami
 ```
-Note that you can not use `sudo` for an account that has not been added to the sudoers group. Next, we set up a group for shared folder permissions
+Note that you can not use `sudo` for an account that has not been added to the sudoers group. Next, we set up a group for shared directory permissions
 ```bash
 $ sudo groupadd builders
 $ sudo usermod -a -G builders sander
 ```
 Each file and directory has an owner and a group, for which the permissions can be set. The owner is the first name in the `ll` output, and the group the second. The group permissions hold for all group members. The members in each group can be found in `/etc/group`.
+
+### How to setup a shared www directory
+See also [here](https://askubuntu.com/questions/162866/correct-permissions-for-var-www-and-wordpress). We want to have a directories where multiple users have read, write and execute rights. First, we need to create a group with those users. This is the `builders` groups, see above. Then, we need to change to group of all files and directories in `/var/www` to the builders group
+```bash
+$ sudo chgrp -R builders /var/www
+```
+Then, set the mode for the directories to `rwxs`. Here, `x` is needed to search the directory, and `s` is needed so that new files and directories have the same permissions. Set the mode for files to `rwx`.
+```bash
+$ find /var/www -type d | sudo xargs chmod g=rwxs
+$ find /var/www -type f | sudo xargs chmod g=rwx
+```
 
 ### How do I setup the production enviroment up on the server
 ```bash
