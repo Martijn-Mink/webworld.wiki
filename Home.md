@@ -31,10 +31,13 @@ For non-executable files the mode should be 664 or `rw-rw-r--`, for executable f
 $ find /var/www -type d | sudo xargs chmod g=rwxs
 ```
 
-### How do I setup the production enviroment up on the server
+### How do I setup the enviroment up on the server?
 ```bash
 $ sudo apt install apache2
+$ sudo apt install git
 ```
+
+Edit `~.bashrc to personal preference`.
 
 ### Next steps
 * Bast practice web security
