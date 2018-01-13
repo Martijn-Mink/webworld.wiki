@@ -35,9 +35,11 @@ $ find /var/www -type d | sudo xargs chmod g=rwxs
 ```bash
 $ sudo apt install apache2
 $ sudo apt install git
+$ mkdir /var/www/dev
+$ cd /var/www/dev
+$ git clone https://github.com/Martijn-Mink/webworld.git
 ```
-
-Edit `~.bashrc` to personal preference.
+The git clone on the server should not be used to push changes. Edit `~/.bashrc` to personal preference.
 
 ### Next steps
 * Bast practice web security
