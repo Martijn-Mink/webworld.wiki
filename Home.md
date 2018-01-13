@@ -21,12 +21,12 @@ $ sudo usermod -a -G builders sander
 ```
 Each file and directory has an owner and a group, for which the permissions can be set. The owner is the first name in the `ll` output, and the group the second. The group permissions hold for all group members. The members in each group can be found in `/etc/group`.
 
-### How to setup a shared www directory
+### How to setup a shared www directory?
 See also [here](https://askubuntu.com/questions/162866/correct-permissions-for-var-www-and-wordpress). We want to have a directories where multiple users have read, write and execute rights. First, we need to create a group with those users. This is the `builders` groups, see above. Then, we need to change to group of all files and directories in `/var/www` to the builders group
 ```bash
 $ sudo chgrp -R builders /var/www
 ```
-For non-executable files the mode should be 664 or `rw-rw-r--`, for executable files the mode should be 774 or `rwxrwxr--`, and for directories 775 or `rwxrwxr-x`. Then, set the group mode for the directories to `rwxs`, i.e., set an additional `s`. Here, `x` is needed to search the directory, and `s` is needed so that new files and directories have the same permissions.
+For non-executable files the mode should be 664 or `rw-rw-r--`, for executable files the mode should be 774 or `rwxrwxr--`, and for directories 775 or `rwxrwxr-x`. Set the group mode for the directories to `rwxs`, i.e., set an additional `s`. Here, `x` is needed to search the directory, and `s` is needed so that new files and directories have the same permissions.
 ```bash
 $ find /var/www -type d | sudo xargs chmod g=rwxs
 ```
@@ -37,7 +37,7 @@ $ sudo apt install apache2
 $ sudo apt install git
 ```
 
-Edit `~.bashrc to personal preference`.
+Edit `~.bashrc` to personal preference.
 
 ### Next steps
 * Bast practice web security
