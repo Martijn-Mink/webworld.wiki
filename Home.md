@@ -1,7 +1,9 @@
 Welcome to the webworld wiki!
 
 ### How to login to the server?
-Use putty, with the IP from Contabo.
+Use putty, with the IP from Contabo. 
+
+On Windows download [ConsoleZ](https://github.com/cbucher/console/releases) and  [ANSICON](https://github.com/adoxa/ansicon/releases). In ConsoleZ create a new tab (Settings > Tabs > Add) with shell equal to `PATH_TO\ansicon.exe PATH_TO\PuTTY\plink.exe -load NAME_OF_WEBWORLD_SAVED_SESSION`.
 
 ### How to setup users on linux system?
 See [here](https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubuntu). Perform the following steps
