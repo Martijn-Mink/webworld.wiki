@@ -43,6 +43,4 @@ The git clone on the server should not be used to push changes. Edit `~/.bashrc`
 
 ### Next steps
 * Bast practice web security
-* Create github account for server, and clone repo
-* Setup rights for /var/www/html
 
