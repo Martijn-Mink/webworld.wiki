@@ -1,7 +1,7 @@
 Welcome to the webworld wiki!
 
 ### How to login to the server?
-On Windows use Putty, with the IP from Contabo. Consider using [SuperPutty](https://github.com/jimradford/superputty/releases), which has tabs and supports screen splitting.
+On Windows use Putty, with the IP from Contabo. Consider using [SuperPutty](https://github.com/jimradford/superputty/releases), which has tabs and supports screen splitting. 
 
 ### How to setup users on linux system?
 See [here](https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubuntu). Perform the following steps
@@ -46,7 +46,7 @@ Some pointers
 * The git clone on the server should not be used to push changes. 
 * Edit `~/.bashrc` to personal preference.
 
-### Security
+### How to automatically upgrade the server
 
 Useful `apt` commands
 * `sudo apt update` to update list of packages
@@ -62,12 +62,21 @@ $ sudo dpkg-reconfigure unattended-upgrades
 ```
 Check the logs in `/var/log/unattended-upgrades/`, to see logging of unattended-upgrades.
 
+### How to make the server secure
+
+The server is running an ssh server. You can check this by typing `ps aux | grep sshd`. The ssh config can be found in `/etc/ssh/sshd_config`. [This link](https://askubuntu.com/questions/178016/how-do-i-keep-track-of-failed-ssh-log-in-attempts) mentions the following commands to check failed login attempts
+```bash
+grep sshd.*Failed /var/log/auth.log | less
+```
+This reveals 1 failed brute forced ssh login attempt every 5 seconds! By checking unique IP addresses, we find that on average there are 300 attempts per IP. 
+
+
 Interesting links
 
 * https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04
 * https://help.ubuntu.com/lts/serverguide/index.html
 * https://wiki.centos.org/HowTos/Network/IPTables
 * https://www.digitalocean.com/community/tutorials/iptables-essentials-common-firewall-rules-and-commands
-
+* https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
 
 
