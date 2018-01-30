@@ -10,7 +10,7 @@ See [here](https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubun
 $ sudo useradd -m sander
 $ sudo passwd sander
 $ sudo usermod -s /bin/bash sander
-$ sudo adduser sander sudo
+$ sudo usermod -a -G sudo sander
 $ sudo usermod -a -G adm sander  # Admin group, for viewing some log files in /var/log.
 $ su - sander
 $ whoami
