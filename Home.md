@@ -1,7 +1,7 @@
 Welcome to the webworld wiki!
 
 ### How to login to the server?
-On Windows use Putty, with the IP from Contabo. Consider using [SuperPutty]https://github.com/jimradford/superputty/releases}, which has tabs and supports screen splitting.
+On Windows use Putty, with the IP from Contabo. Consider using [SuperPutty](https://github.com/jimradford/superputty/releases), which has tabs and supports screen splitting.
 
 ### How to setup users on linux system?
 See [here](https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubuntu). Perform the following steps
