@@ -54,16 +54,19 @@ Useful `apt` commands
 * `sudo apt upgrade` to upgrade those packages. Rerun to see if any not upgraded.
 * Those packages require restart and are upgraded with the command `sudo apt dist-upgrade`
 
-Setup unattended upgrades. See [this blog](https://blog.mafr.de/2015/02/26/ubuntu-unattended-upgrades/).
+Instead of using these commands regularly, we use unattended upgrades. See [this blog](https://blog.mafr.de/2015/02/26/ubuntu-unattended-upgrades/). 
 
 ```bash
-$ sudo apt-get install unattended-upgrades update-notifier-common
+$ sudo apt install unattended-upgrades update-notifier-common
 $ sudo dpkg-reconfigure unattended-upgrades
 ```
 Check the logs in `/var/log/unattended-upgrades/`, to see logging of unattended-upgrades.
 
+Interesting links
+
+* https://help.ubuntu.com/lts/serverguide/index.html
+* https://wiki.centos.org/HowTos/Network/IPTables
+* https://www.digitalocean.com/community/tutorials/iptables-essentials-common-firewall-rules-and-commands
 
 
 
-
-https://askubuntu.com/questions/421684/cant-access-apache-error-logs
