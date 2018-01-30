@@ -51,3 +51,12 @@ Some pointers
 * `sudo apt-get upgrade` to upgrade those packages. Rerun to see if any are kept back.
 * Packages which require restart are upgraded with the command `sudo apt dist-upgrade`
 
+
+* `sudo apt-get update` to update list of packages
+* `apt list --upgradable` to see list of upgradable packages
+* `sudo apt-get upgrade` to upgrade those packages. Rerun to see if any are kept back.
+* Packages which require restart are upgraded with the command `sudo apt dist-upgrade`
+
+https://askubuntu.com/questions/590898/what-is-dpkg-reconfigure-and-how-is-it-different-from-dpkg-configure
+https://blog.mafr.de/2015/02/26/ubuntu-unattended-upgrades/
+https://askubuntu.com/questions/421684/cant-access-apache-error-logs
