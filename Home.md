@@ -48,17 +48,22 @@ Some pointers
 
 ### Security
 
-* `sudo apt-get update` to update list of packages
+Useful `apt` commands
+* `sudo apt update` to update list of packages
 * `apt list --upgradable` to see list of upgradable packages
-* `sudo apt-get upgrade` to upgrade those packages. Rerun to see if any are kept back.
-* Packages which require restart are upgraded with the command `sudo apt dist-upgrade`
+* `sudo apt upgrade` to upgrade those packages. Rerun to see if any not upgraded.
+* Those packages require restart and are upgraded with the command `sudo apt dist-upgrade`
+
+Setup unattended upgrades. See [this blog](https://blog.mafr.de/2015/02/26/ubuntu-unattended-upgrades/).
+
+```bash
+$ sudo apt-get install unattended-upgrades update-notifier-common
+$ sudo dpkg-reconfigure unattended-upgrades
+```
+Check the logs in `/var/log/unattended-upgrades/`, to see logging of unattended-upgrades.
 
 
-* `sudo apt-get update` to update list of packages
-* `apt list --upgradable` to see list of upgradable packages
-* `sudo apt-get upgrade` to upgrade those packages. Rerun to see if any are kept back.
-* Packages which require restart are upgraded with the command `sudo apt dist-upgrade`
 
-https://askubuntu.com/questions/590898/what-is-dpkg-reconfigure-and-how-is-it-different-from-dpkg-configure
-https://blog.mafr.de/2015/02/26/ubuntu-unattended-upgrades/
+
+
 https://askubuntu.com/questions/421684/cant-access-apache-error-logs
