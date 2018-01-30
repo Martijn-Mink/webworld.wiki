@@ -64,6 +64,7 @@ Check the logs in `/var/log/unattended-upgrades/`, to see logging of unattended-
 
 Interesting links
 
+* https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04
 * https://help.ubuntu.com/lts/serverguide/index.html
 * https://wiki.centos.org/HowTos/Network/IPTables
 * https://www.digitalocean.com/community/tutorials/iptables-essentials-common-firewall-rules-and-commands
