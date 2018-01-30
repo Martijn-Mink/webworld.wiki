@@ -39,8 +39,15 @@ $ mkdir /var/www/dev
 $ cd /var/www/dev
 $ git clone https://github.com/Martijn-Mink/webworld.git
 ```
-The git clone on the server should not be used to push changes. Edit `~/.bashrc` to personal preference.
+Some pointers
 
-### Next steps
-* Bast practice web security
+* The git clone on the server should not be used to push changes. 
+* Edit `~/.bashrc` to personal preference.
+
+### Security
+
+* `sudo apt-get update` to update list of packages
+* `apt list --upgradable` to see list of upgradable packages
+* `sudo apt-get upgrade` to upgrade those packages. Rerun to see if any are kept back.
+* Packages which require restart are upgraded with the command `sudo apt dist-upgrade`
 
