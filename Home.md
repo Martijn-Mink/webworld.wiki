@@ -68,7 +68,10 @@ The server is running an ssh server. You can check this by typing `ps aux | grep
 ```bash
 grep sshd.*Failed /var/log/auth.log | less
 ```
-This reveals 1 failed brute forced ssh login attempt every 5 seconds! By checking unique IP addresses, we find that on average there are 300 attempts per IP. 
+This reveals 1 failed brute forced ssh login attempt every 5 seconds! By checking unique IP addresses, we find that on average there are 300 attempts per IP. The first steps we take are
+
+1) Disable root login in `/etc/ssh/sshd_config`. Now, attackers do not have a default username (root) to try.
+2) Change the ssh port from 22 to something non-default. This should severely lessen the amount of brute force attacks.
 
 
 Interesting links
