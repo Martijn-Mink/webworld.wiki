@@ -91,12 +91,9 @@ $ sudo ufw status verbose
 
 Note that `/etc/services` gives a mapping between services and port numbers. We should not modify the ssh port with our custom value, since this value is also used for establishing ssh connections with other parties.
 
-Interesting links
+# Interesting links
 
-* https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04
 * https://help.ubuntu.com/lts/serverguide/index.html
-* https://wiki.centos.org/HowTos/Network/IPTables
-* https://www.digitalocean.com/community/tutorials/iptables-essentials-common-firewall-rules-and-commands
 * https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
 
 
