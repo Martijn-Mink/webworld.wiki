@@ -64,7 +64,7 @@ Check the logs in `/var/log/unattended-upgrades/`, to see logging of unattended-
 
 * Add to `Allowed-Origins` `-updates`
 
-### How to make the server secure
+### How to make ssh login secure
 
 The server is running an ssh server. You can check this by typing `ps aux | grep sshd`. The ssh config can be found in `/etc/ssh/sshd_config`. [This link](https://askubuntu.com/questions/178016/how-do-i-keep-track-of-failed-ssh-log-in-attempts) mentions the following commands to check failed login attempts
 ```bash
@@ -73,8 +73,23 @@ grep sshd.*Failed /var/log/auth.log | less
 This reveals 1 failed brute forced ssh login attempt every 5 seconds! By checking unique IP addresses, we find that on average there are 300 attempts per IP. The first steps we take are
 
 1) Disable root login in `/etc/ssh/sshd_config`. Now, attackers do not have a default username (root) to try.
-2) Change the ssh port from 22 to something non-default. This should severely lessen the amount of brute force attacks.
+2) Change the ssh port from 22 to something non-default. This should severely lessen the amount of brute force attacks. Indeed, this leads to no brute-force attempts in the last 23 hours.
 
+Apparently, the line 'Did not receive identification string' indicates a failed connection, which may be a port scanner. We only get those a few times per day.
+
+### How to set up a firewall
+
+We follow [these instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-14-04). We use the instructions
+
+```
+$ sudo ufw default deny incoming
+$ sudo ufw default allow outgoing
+$ sudo ufw allow 22  # Replace 22 by new ssh port number
+$ sudo ufw enable
+$ sudo ufw status verbose
+```
+
+Note that `/etc/services` gives a mapping between services and port numbers. We should not modify the ssh port with our custom value, since this value is also used for establishing ssh connections with other parties.
 
 Interesting links
 
