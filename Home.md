@@ -85,10 +85,10 @@ We follow [these instructions](https://www.digitalocean.com/community/tutorials/
 $ sudo ufw default deny incoming
 $ sudo ufw default allow outgoing
 $ sudo ufw allow 22  # Replace 22 by new ssh port number
+$ sudo ufw allow 80  # http port number
 $ sudo ufw enable
 $ sudo ufw status verbose
 ```
-
 Note that `/etc/services` gives a mapping between services and port numbers. We should not modify the ssh port with our custom value, since this value is also used for establishing ssh connections with other parties.
 
 # Interesting links
