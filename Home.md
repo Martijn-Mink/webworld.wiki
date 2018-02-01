@@ -60,7 +60,9 @@ Instead of using these commands regularly, we use unattended upgrades. See [this
 $ sudo apt install unattended-upgrades update-notifier-common
 $ sudo dpkg-reconfigure unattended-upgrades
 ```
-Check the logs in `/var/log/unattended-upgrades/`, to see logging of unattended-upgrades.
+Check the logs in `/var/log/unattended-upgrades/`, to see logging of unattended-upgrades. See `/etc/apt/apt.conf.d/50unattended-upgrades` for the unattended-upgrades config file. Changes that are made
+
+* Add to `Allowed-Origins` `-updates`
 
 ### How to make the server secure
 
