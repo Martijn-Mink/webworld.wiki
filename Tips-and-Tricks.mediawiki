@@ -1,4 +1,4 @@
-* Rendering MediaWiki code automatically creates a table of contents. See [] for syntax.
+* Rendering MediaWiki code automatically creates a table of contents
 * MySQL stores its databases in <code>/var/lib/mysql*</code>, but this location does not need to be accessed directly.
 * MySQL has a command line interface <code>mysql</code> from which one can issue commands.
 * We can use <code>MySQLdb</code> to issue SQL commands from Python. Example code is 
@@ -26,5 +26,4 @@ db.close()
 ```
 
 = Links =
-* [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki formatting]
 * [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki formatting]
