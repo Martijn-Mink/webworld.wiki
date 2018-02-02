@@ -91,6 +91,12 @@ $ sudo ufw status verbose
 ```
 Note that `/etc/services` gives a mapping between services and port numbers. We should not modify the ssh port with our custom value, since this value is also used for establishing ssh connections with other parties.
 
+## How to setup MediaWiki
+
+We follow [this link](https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Debian_or_Ubuntu).
+
+sudo apt-get install python-mysqldb
+
 # Interesting links
 
 * https://help.ubuntu.com/lts/serverguide/index.html
