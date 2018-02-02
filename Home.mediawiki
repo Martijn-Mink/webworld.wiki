@@ -39,10 +39,17 @@ $ find /var/www -type d | sudo xargs chmod g=rwxs
 ```
 
 ===  How do I setup the enviroment up on the server? ===
-```bash
+
+We follow [https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Debian_or_Ubuntu this link]
+
+```
 $ sudo apt install apache2
 $ sudo apt install git
+$ sudo apt install mysql-server php php-mysql libapache2-mod-php php-xml php-mbstring
 $ sudo apt install python-mysqldb
+```
+Next, we setup the repo working directory.
+```
 $ mkdir /var/www/dev
 $ cd /var/www/dev
 $ git clone https://github.com/Martijn-Mink/webworld.git
