@@ -11,8 +11,7 @@ db = MySQLdb.connect(host="localhost",    # your host, usually localhost
                      passwd="",
                      db="events")        # name of the data base
 
-# you must create a Cursor object. It will let
-#  you execute all the queries you need
+# you must create a Cursor object. It will let you execute all the queries you need
 cur = db.cursor()
 
 # Use all the SQL you like
