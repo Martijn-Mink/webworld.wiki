@@ -68,11 +68,6 @@ CREATE DATABASE my_wiki;
 ```
 and go <code>http://IP_ADSRESS/mediawiki/</code> and follow instructions to install MediaWiki. You get a file <code>LocalSettings.php</code> which should be copied to <code>/var/www/html/mediawiki</code>. If copying from Windows into SuperPutty, make sure source has Windows line endings. 
 
-Some additional pointers
-
-* The git clone on the server should not be used to push changes. 
-* Edit <code>~/.bashrc</code> to personal preference.
-
 ==  Security ==
 ===  How to automatically upgrade the server ===
 
