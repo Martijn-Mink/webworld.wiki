@@ -58,8 +58,8 @@ Setup MediaWiki
 ```
 $ wget https://releases.wikimedia.org/mediawiki/1.30/mediawiki-1.30.0.tar.gz
 $ tar -xf mediawiki-1.30.0.tar.gz  # x for extract, f for from file
-$ sudo mkdir /var/lib/mediawiki
-$ sudo mv mediawiki-*/* /var/lib/mediawiki
+$ mkdir /var/www/html/mediawiki
+$ mv mediawiki-*/* /var/www/html/mediawiki
 ```
 Create a database <code>my_wiki</code>
 ```
