@@ -2,7 +2,7 @@
 * MySQL stores its databases in <code>/var/lib/mysql*</code>, but this location does not need to be accessed directly.
 * MySQL has a command line interface <code>mysql</code> from which one can issue commands.
 * We can use <code>MySQLdb</code> to issue mysql/sql? commands from Python. Example code is 
-'''
+```
 #!/usr/bin/python
 import MySQLdb
 
