@@ -1,6 +1,6 @@
 == Login ==
 
-==  How to login to the server? ===
+===  How to login to the server? ===
 On Windows use Putty, with the IP from Contabo. Note that we port for ssh different from 22. Consider using [SuperPutty](https://github.com/jimradford/superputty/releases), which has tabs and supports screen splitting. 
 
 === What is the website IP address? ===
