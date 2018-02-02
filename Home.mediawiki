@@ -80,7 +80,7 @@ Check the logs in <code>/var/log/unattended-upgrades/</code>, to see logging of 
 
 ===  How to make ssh login secure ===
 
-The server is running an ssh server. You can check this by typing <code>ps aux | grep sshd</code>. The ssh config can be found in <code>/etc/ssh/sshd_config</code>. [https://askubuntu.com/questions/178016/how-do-i-keep-track-of-failed-ssh-log-in-attemptsThis link mentions the following commands to check failed login attempts
+The server is running an ssh server. You can check this by typing <code>ps aux | grep sshd</code>. The ssh config can be found in <code>/etc/ssh/sshd_config</code>. [https://askubuntu.com/questions/178016/how-do-i-keep-track-of-failed-ssh-log-in-attempts This link] mentions the following commands to check failed login attempts
 ```
 grep sshd.*Failed /var/log/auth.log | less
 ```
@@ -93,8 +93,7 @@ Apparently, the line <code>Did not receive identification string</code> indicate
 
 ===  How to set up a firewall ===
 
-We follow [these instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-14-04). We use the instructions
-
+We follow [https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-14-04 these instructions]. We use the instructions
 ```
 $ sudo ufw default deny incoming
 $ sudo ufw default allow outgoing
@@ -103,12 +102,7 @@ $ sudo ufw allow 80  # http port number
 $ sudo ufw enable
 $ sudo ufw status verbose
 ```
-Note that `/etc/services` gives a mapping between services and port numbers. We should not modify the ssh port with our custom value, since this value is also used for establishing ssh connections with other parties.
-
-## How to setup MediaWiki
-
-We follow [this link](https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Debian_or_Ubuntu).
-
+Note that <code>/etc/services</code> gives a mapping between services and port numbers. We should not modify the ssh port with our custom value, since this value is also used for establishing ssh connections with other parties.
 
 
 # Interesting links
