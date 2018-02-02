@@ -1,7 +1,14 @@
 Welcome to the webworld wiki!
 
-===  How to login to the server? ===
+== Login ==
+
+==  How to login to the server? ===
 On Windows use Putty, with the IP from Contabo. Note that we port for ssh different from 22. Consider using [SuperPutty](https://github.com/jimradford/superputty/releases), which has tabs and supports screen splitting. 
+
+=== What is the website IP address? ===
+This is the same IP from Contabo.
+
+== Setup ==
 
 ===  How to setup users on linux system? ===
 See [here](https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubuntu). Perform the following steps
@@ -37,6 +44,7 @@ $ find /var/www -type d | sudo xargs chmod g=rwxs
 ```bash
 $ sudo apt install apache2
 $ sudo apt install git
+$ sudo apt install python-mysqldb
 $ mkdir /var/www/dev
 $ cd /var/www/dev
 $ git clone https://github.com/Martijn-Mink/webworld.git
@@ -96,7 +104,7 @@ Note that `/etc/services` gives a mapping between services and port numbers. We 
 
 We follow [this link](https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Debian_or_Ubuntu).
 
-sudo apt-get install python-mysqldb
+
 
 # Interesting links
 
