@@ -21,7 +21,7 @@ $ su - sander
 $ whoami
 $ groups
 ```
-Note that you can not use `sudo` for an account that has not been added to the sudoers group. Next, we set up a group for shared directory permissions
+Note that you can not use <code>sudo</code> for an account that has not been added to the sudoers group. Next, we set up a group for shared directory permissions
 ```bash
 $ sudo groupadd builders
 $ sudo usermod -a -G builders sander
