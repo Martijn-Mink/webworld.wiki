@@ -62,34 +62,34 @@ Some additional pointers
 ==  Security ==
 ===  How to automatically upgrade the server ===
 
-Useful `apt` commands
-* `sudo apt update` to update list of packages
-* `apt list --upgradable` to see list of upgradable packages
-* `sudo apt upgrade` to upgrade those packages. Rerun to see if any not upgraded.
-* Those packages require restart and are upgraded with the command `sudo apt dist-upgrade`
+Useful <code>apt</code> commands
+* <code>sudo apt update</code> to update list of packages
+* <code>apt list --upgradable</code> to see list of upgradable packages
+* <code>sudo apt upgrade</code> to upgrade those packages. Rerun to see if any not upgraded.
+* Those packages require restart and are upgraded with the command <code>sudo apt dist-upgrade</code>
 
-Instead of using these commands regularly, we use unattended upgrades. See [this blog](https://blog.mafr.de/2015/02/26/ubuntu-unattended-upgrades/). 
+Instead of using these commands regularly, we use unattended upgrades. See [https://blog.mafr.de/2015/02/26/ubuntu-unattended-upgrades this blog]. 
 
-```bash
+```
 $ sudo apt install unattended-upgrades update-notifier-common
 $ sudo dpkg-reconfigure unattended-upgrades
 ```
-Check the logs in `/var/log/unattended-upgrades/`, to see logging of unattended-upgrades. See `/etc/apt/apt.conf.d/50unattended-upgrades` for the unattended-upgrades config file. Changes that are made
+Check the logs in <code>/var/log/unattended-upgrades/</code>, to see logging of unattended-upgrades. See <code>/etc/apt/apt.conf.d/50unattended-upgrades</code> for the unattended-upgrades config file. Changes that are made
 
-* Add to `Allowed-Origins` `-updates`
+* Add to <code>Allowed-Origins</code> <code>distribution-updates</code>
 
 ===  How to make ssh login secure ===
 
-The server is running an ssh server. You can check this by typing `ps aux | grep sshd`. The ssh config can be found in `/etc/ssh/sshd_config`. [This link](https://askubuntu.com/questions/178016/how-do-i-keep-track-of-failed-ssh-log-in-attempts) mentions the following commands to check failed login attempts
-```bash
+The server is running an ssh server. You can check this by typing <code>ps aux | grep sshd</code>. The ssh config can be found in <code>/etc/ssh/sshd_config</code>. [https://askubuntu.com/questions/178016/how-do-i-keep-track-of-failed-ssh-log-in-attemptsThis link mentions the following commands to check failed login attempts
+```
 grep sshd.*Failed /var/log/auth.log | less
 ```
 This reveals 1 failed brute forced ssh login attempt every 5 seconds! By checking unique IP addresses, we find that on average there are 300 attempts per IP. The first steps we take are
 
-1) Disable root login in `/etc/ssh/sshd_config`. Now, attackers do not have a default username (root) to try.
+1) Disable root login in <code>/etc/ssh/sshd_config</code>. Now, attackers do not have a default username (root) to try.
 2) Change the ssh port from 22 to something non-default. This should severely lessen the amount of brute force attacks. Indeed, this leads to no brute-force attempts in the last 23 hours.
 
-Apparently, the line 'Did not receive identification string' indicates a failed connection, which may be a port scanner. We only get those a few times per day.
+Apparently, the line <code>Did not receive identification string</code> indicates a failed connection, which may be a port scanner. We only get those a few times per day.
 
 ===  How to set up a firewall ===
 
