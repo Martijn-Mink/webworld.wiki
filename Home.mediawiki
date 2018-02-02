@@ -9,7 +9,7 @@ This is the same IP from Contabo.
 == Setup ==
 
 ===  How to setup users on linux system? ===
-See [here](https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubuntu). Perform the following steps
+See [https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubuntu here]. Perform the following steps
 
 ```bash
 $ sudo useradd -m sander
