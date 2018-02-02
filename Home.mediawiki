@@ -1,9 +1,11 @@
 Welcome to the webworld wiki!
 
-### How to login to the server?
+===  How to login to the server? ===
+===  How to login to the server? ===
 On Windows use Putty, with the IP from Contabo. Note that we port for ssh different from 22. Consider using [SuperPutty](https://github.com/jimradford/superputty/releases), which has tabs and supports screen splitting. 
 
-### How to setup users on linux system?
+===  How to setup users on linux system? ===
+===  How to setup users on linux system? ===
 See [here](https://stackoverflow.com/questions/38288/how-do-i-add-a-user-in-ubuntu). Perform the following steps
 
 ```bash
@@ -23,7 +25,8 @@ $ sudo usermod -a -G builders sander
 ```
 Each file and directory has an owner and a group, for which the permissions can be set. The owner is the first name in the `ll` output, and the group the second. The group permissions hold for all group members. The members in each group can be found in `/etc/group`.
 
-### How to setup a shared www directory?
+===  How to setup a shared www directory? ===
+===  How to setup a shared www directory? ===
 See also [here](https://askubuntu.com/questions/162866/correct-permissions-for-var-www-and-wordpress). We want to have a directories where multiple users have read, write and execute rights. First, we need to create a group with those users. This is the `builders` groups, see above. Then, we need to change to group of all files and directories in `/var/www` to the builders group
 ```bash
 $ sudo chgrp -R builders /var/www
@@ -33,7 +36,8 @@ For non-executable files the mode should be 664 or `rw-rw-r--`, for executable f
 $ find /var/www -type d | sudo xargs chmod g=rwxs
 ```
 
-### How do I setup the enviroment up on the server?
+===  How do I setup the enviroment up on the server? ===
+===  How do I setup the enviroment up on the server? ===
 ```bash
 $ sudo apt install apache2
 $ sudo apt install git
@@ -46,7 +50,8 @@ Some pointers
 * The git clone on the server should not be used to push changes. 
 * Edit `~/.bashrc` to personal preference.
 
-### How to automatically upgrade the server
+===  How to automatically upgrade the server ===
+===  How to automatically upgrade the server ===
 
 Useful `apt` commands
 * `sudo apt update` to update list of packages
@@ -64,7 +69,8 @@ Check the logs in `/var/log/unattended-upgrades/`, to see logging of unattended-
 
 * Add to `Allowed-Origins` `-updates`
 
-### How to make ssh login secure
+===  How to make ssh login secure ===
+===  How to make ssh login secure ===
 
 The server is running an ssh server. You can check this by typing `ps aux | grep sshd`. The ssh config can be found in `/etc/ssh/sshd_config`. [This link](https://askubuntu.com/questions/178016/how-do-i-keep-track-of-failed-ssh-log-in-attempts) mentions the following commands to check failed login attempts
 ```bash
@@ -77,7 +83,8 @@ This reveals 1 failed brute forced ssh login attempt every 5 seconds! By checkin
 
 Apparently, the line 'Did not receive identification string' indicates a failed connection, which may be a port scanner. We only get those a few times per day.
 
-### How to set up a firewall
+===  How to set up a firewall ===
+===  How to set up a firewall ===
 
 We follow [these instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-14-04). We use the instructions
 
