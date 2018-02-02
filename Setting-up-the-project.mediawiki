@@ -40,7 +40,7 @@ $ find /var/www -type d | sudo xargs chmod g=rwxs
 
 ===  How do I setup the enviroment up on the server? ===
 
-We follow [https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Debian_or_Ubuntu this link] and use the commands
+We follow [https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Debian_or_Ubuntu this link] and [https://www.digitalocean.com/community/tutorials/how-to-install-mediawiki-on-ubuntu-14-04 this link] and use the commands
 
 ```
 $ sudo apt install apache2
@@ -61,6 +61,12 @@ $ tar -xf mediawiki-1.30.0.tar.gz  # x for extract, f for from file
 $ sudo mkdir /var/lib/mediawiki
 $ sudo mv mediawiki-*/* /var/lib/mediawiki
 ```
+Create a database <code>my_wiki</code>
+```
+mysql -u root
+CREATE DATABASE my_wiki;
+```
+and go <code>http://IP_ADSRESS/mediawiki/</code> and follow instructions to install MediaWiki.
 
 Some additional pointers
 
