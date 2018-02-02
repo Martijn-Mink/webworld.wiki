@@ -3,6 +3,8 @@
 * Rendering MediaWiki code automatically creates a table of contents
 * MySQL stores its databases in <code>/var/lib/mysql*</code>, but this location does not need to be accessed directly.
 * MySQL has a command line interface <code>mysql</code> from which one can issue commands.
+* The git clone on the server should not be used to push changes. 
+* Edit <code>~/.bashrc</code> to personal preference.
 * We can use <code>MySQLdb</code> to issue SQL commands from Python. Example code is 
 ```
 #!/usr/bin/python
