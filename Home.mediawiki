@@ -1,5 +1,3 @@
-Welcome to the webworld wiki!
-
 == Login ==
 
 ==  How to login to the server? ===
