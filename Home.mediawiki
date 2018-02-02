@@ -30,10 +30,10 @@ Each file and directory has an owner and a group, for which the permissions can 
 
 ===  How to setup a shared www directory? ===
 See also [https://askubuntu.com/questions/162866/correct-permissions-for-var-www-and-wordpress here]. We want to have a directories where multiple users have read, write and execute rights. First, we need to create a group with those users. This is the <code>builders</code> groups, see above. Then, we need to change to group of all files and directories in <code>/var/www</code> to the builders group
-```bash
+```
 $ sudo chgrp -R builders /var/www
 ```
-For non-executable files the mode should be 664 or `rw-rw-r--`, for executable files the mode should be 774 or `rwxrwxr--`, and for directories 775 or `rwxrwxr-x`. Set the group mode for the directories to `rwxs`, i.e., set an additional `s`. Here, `x` is needed to search the directory, and `s` is needed so that new files and directories have the same permissions.
+For non-executable files the mode should be 664 or <code>rw-rw-r--</code>, for executable files the mode should be 774 or <code>rwxrwxr--</code>, and for directories 775 or <code>rwxrwxr-x</code>. Set the group mode for the directories to <code>rwxs</code>, i.e., set an additional <code>s</code>. Here, <code>x</code> is needed to search the directory, and <code>s</code> is needed so that new files and directories have the same permissions.
 ```
 $ find /var/www -type d | sudo xargs chmod g=rwxs
 ```
