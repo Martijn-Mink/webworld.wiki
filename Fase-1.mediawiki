@@ -18,7 +18,7 @@
 ** waterniveau
 ** function geef2darray van hoogtes
 ** function geef2darray van voedingswaardes
-** create
+** create(2darray_hoogte)
 
 * klasse Tegel
 ** Hoogte (eventueel functie)
