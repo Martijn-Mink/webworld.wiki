@@ -5,19 +5,20 @@
 
 * Simpele tool met een GUI die lokaal draait om map grootte en generatie parameters in te stellen. Vorm van continenten, hoogte van water, algemene rijkheid van het land.
 
-* We gebruiken de python (http)-requests library om wiki pagina's te creëren 
+
 
 = Invoer =
 * Map grootte en generatie parameters
 
 = Ontwerp =
 * We gebruiken python
+* We gebruiken de python (http)-requests library om wiki pagina's te creëren 
 
-* module WikiApi
+* module wiki_utils
 ** functie om een pagina met plaatjes maken
 ** sync_to_wiki(object), schrijft object naar wiki met alle velden en plaatsjes van 2d arrays.
 
-** functie om van wereld een pagina te maken
+** functie om van wereld een object een pagina
 
 * klasse Wereld
 ** met 2d array van tegels, de index in de array bepaalt de coördinaat
