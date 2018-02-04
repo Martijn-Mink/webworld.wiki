@@ -1,5 +1,5 @@
 = Resultaat =
-* Landkaart met tegels met eigenschappen. Eigenschappen zijn hoogte en voedingswaarde en is het boven of onder water. Landkaart wordt gegenereerd door Perlin noise, [http://www-cs-students.stanford.edu/~amitp/game-programming/polygon-map-generation zie ook].
+* Landkaart met tegels met eigenschappen. Eigenschappen zijn hoogte en voedingswaarde en is het boven of onder water. Landkaart wordt gegenereerd door Perlin noise, [https://pypi.python.org/pypi/noise/ py module], [http://www-cs-students.stanford.edu/~amitp/game-programming/polygon-map-generation zie ook].
 
 * Verschillende landkaart kleuringen naar de wiki, waarbij water blauw is en land gekleurd wordt door hoogte of voedingswaarde. Ook experimenteren met licht donker door hoogte/kleur door voedingswaarde.
 
