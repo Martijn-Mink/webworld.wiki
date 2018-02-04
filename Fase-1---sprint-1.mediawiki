@@ -1,9 +1,11 @@
 = Resultaat =
 * Landkaart met tegels met eigenschappen. Eigenschappen zijn hoogte en voedingswaarde en is het boven of onder water. Landkaart wordt gegenereerd door Perlin noise, [https://pypi.python.org/pypi/noise/ py module], [http://www-cs-students.stanford.edu/~amitp/game-programming/polygon-map-generation zie ook].
 
-* Verschillende landkaart kleuringen naar de wiki, waarbij water blauw is en land gekleurd wordt door hoogte of voedingswaarde. Ook experimenteren met licht donker door hoogte/kleur door voedingswaarde.
+* Verschillende landkaart kleuringen naar de wiki, waarbij water blauw is en land gekleurd wordt door hoogte of voedingswaarde. Ook experimenteren met licht donker door hoogte/kleur door voedingswaarde. En ook waarde van het water niveau
 
 * Simpele tool met een GUI die lokaal draait om map grootte en generatie parameters in te stellen. Vorm van continenten, hoogte van water, algemene rijkheid van het land.
+
+* We gebruiken de python (http)-requests library om wiki pagina's te creëren 
 
 = Invoer =
 * Map grootte en generatie parameters
@@ -11,8 +13,11 @@
 = Ontwerp =
 * We gebruiken python
 
-* klasse WikiApi
-** Een pagina met plaatjes maken
+* module WikiApi
+** functie om een pagina met plaatjes maken
+** sync_to_wiki(object), schrijft object naar wiki met alle velden en plaatsjes van 2d arrays.
+
+** functie om van wereld een pagina te maken
 
 * klasse Wereld
 ** met 2d array van tegels, de index in de array bepaalt de coördinaat
