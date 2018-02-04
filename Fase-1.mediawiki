@@ -14,14 +14,14 @@
 * klasse WikiApi
 
 * klasse Wereld
-  * met 2d array van tegels, de index in de array bepaalt de coördinaat
-  * waterniveau
-  * function geef2darray van hoogtes
-  * function geef2darray van voedingswaardes
+** met 2d array van tegels, de index in de array bepaalt de coördinaat
+** waterniveau
+** function geef2darray van hoogtes
+** function geef2darray van voedingswaardes
 
 * klasse Tegel
-  * Hoogte (eventueel functie)
-  * Voedingswaarde, (eventueel functie)
+** Hoogte (eventueel functie)
+** Voedingswaarde, (eventueel functie)
 
 
 
