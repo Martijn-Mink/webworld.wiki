@@ -12,6 +12,7 @@
 * We gebruiken python
 
 * klasse WikiApi
+** Een pagina met plaatjes maken
 
 * klasse Wereld
 ** met 2d array van tegels, de index in de array bepaalt de coördinaat
