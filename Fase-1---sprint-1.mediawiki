@@ -1,35 +1,35 @@
-= Resultaat =
-* Landkaart met tegels met eigenschappen. Eigenschappen zijn hoogte en voedingswaarde en is het boven of onder water. Landkaart wordt gegenereerd door Perlin noise, [https://pypi.python.org/pypi/noise/ py module], [http://www-cs-students.stanford.edu/~amitp/game-programming/polygon-map-generation zie ook].
+= Resultaten =
+* Implementatie van een wereld die bestaat uit een 2d array van tegels met de eigenschappen hoogte en voedingswaarde. De 'hoogtekaarten' worden gegenereerd door de [https://pypi.python.org/pypi/noise/ python noise module]. De wereld heeft ook een waterniveau dat bepaalt welke tegels onder water liggen.
 
-* Verschillende landkaart kleuringen naar de wiki, waarbij water blauw is en land gekleurd wordt door hoogte of voedingswaarde. Ook experimenteren met licht donker door hoogte/kleur door voedingswaarde. En ook waarde van het water niveau. Wordt naar de wiki geschreven door een python script dat vanaf overal gerund kan worden, gebruikmakendc van site ip ipv local host.
+* Visualisatie van de wereld op de wiki, door middel van verschillende landkaarten. Water wordt blauw gekleurd en land door hoogte of voedingswaarde. Daarnaast een landkaart waarin beide grootheden gecombineerd worden, bijvoorbeeld licht en donker wordt bepaald door hoogte en de kleur door voedingswaarde.
 
-* Simpele tool met een GUI die lokaal draait om map grootte en generatie parameters in te stellen. Vorm van continenten, hoogte van water, algemene rijkheid van het land.
-
-
+* Simpele tool met een GUI die lokaal draait om map grootte en generatie parameters te exploreren, bijvoorbeeld grootte van de wereld, hoogte van water, en voedingswaarde van het land.
 
 = Invoer =
-* Map grootte en generatie parameters
+* Wereld grootte 
+* Water niveau
+* Perlin noise instellingen voor generatie van 'hoogtekaarten'
 
 = Ontwerp =
-* We gebruiken python
+* De wiki pagina wordt geschreven door een python script dat een http request stuurt naar de MediaWiki op de server.
 * We gebruiken de python (http)-requests library om wiki pagina's te creëren 
 
-* module wiki_utils
-** functie om een pagina met plaatjes maken
-** sync_to_wiki(object), schrijft object naar wiki met alle velden en plaatsjes van 2d arrays.
+=== module wiki_utils ===
+* def write_to_wiki(object): maakt een object een wiki pagina met alle velden en plaatjes van 2d arrays.
 
-** functie om van wereld een object een pagina
-
-* klasse Wereld
-** met 2d array van tegels, de index in de array bepaalt de coördinaat
+=== klasse World ===
+* velden
+** 2d array van tegels, de index in de array bepaalt de x en y coördinaat
 ** waterniveau
-** function geef2darray van hoogtes
-** function geef2darray van voedingswaardes
-** create(2darray_hoogte)
+* functies
+** def give_height_map(): geef hoogte kaart als numpy array
+** def give_food_map(): geef voedingswaarde kaart als numpy array
+** def __init__(height_map, water_level): constructor
 
-* klasse Tegel
-** Hoogte (eventueel functie)
-** Voedingswaarde, (eventueel functie)
+=== klasse Tile ===
+* velden
+** Hoogte
+** Voedingswaarde
 
 
 
