@@ -10,7 +10,7 @@
 * Water niveau
 * Perlin noise instellingen voor generatie van 'hoogtekaarten'
 
-= Ontwerp =
+== Ontwerp ==
 * De wiki pagina wordt geschreven door een python script dat een http request stuurt naar de MediaWiki op de server.
 * We gebruiken de python (http)-requests library om wiki pagina's te creëren 
 
