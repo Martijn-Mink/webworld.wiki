@@ -3,19 +3,21 @@
 
 * Visualisatie van de wereld op de wiki, door middel van verschillende landkaarten. Water wordt blauw gekleurd en land door hoogte of voedingswaarde. Daarnaast een landkaart waarin beide grootheden gecombineerd worden, bijvoorbeeld licht en donker wordt bepaald door hoogte en de kleur door voedingswaarde.
 
-* Simpele tool met een GUI die lokaal draait om map grootte en generatie parameters te exploreren, bijvoorbeeld grootte van de wereld, hoogte van water, en voedingswaarde van het land.
+* Simpele tool met een GUI die lokaal draait om het effect van map grootte en de generatieparameters te exploreren, bijvoorbeeld grootte van de wereld, hoogte van water, en voedingswaarde van het land.
 
 == Invoer ==
-* Wereld grootte 
+* Wereld grootte (hoogte keer breedte in tegels)
 * Water niveau
-* Perlin noise instellingen voor generatie van 'hoogtekaarten'
+* Perlin noise instellingen voor generatie van hoogtekaart
 
 == Ontwerp ==
-* De wiki pagina wordt geschreven door een python script dat een http request stuurt naar de MediaWiki op de server.
-* We gebruiken de python (http)-requests library om wiki pagina's te creëren 
+* De wiki pagina wordt geschreven door een python script lokaal draait en een http request stuurt naar de MediaWiki op de server
+* De 2d arrays worden als plaatjes weergegeven op de wiki
+* We gebruiken de python (http)-requests library om wiki pagina's te creëren
 
-=== module wiki_utils ===
-* def write_to_wiki(object): maakt een object een wiki pagina met alle velden en plaatjes van 2d arrays.
+=== module wikiutils ===
+* def create_page(object): maakt een object een wiki pagina met alle velden en plaatjes van 2d arrays.
+* def send_page(page): publish a page to the wiki
 
 === klasse World ===
 * velden
@@ -25,6 +27,7 @@
 ** def give_height_map(): geef hoogte kaart als numpy array
 ** def give_food_map(): geef voedingswaarde kaart als numpy array
 ** def __init__(height_map, water_level): constructor
+* De hoogtes hebben waardes tussen 0 en 100, de bijbehorende voedingswaarde is de inverse daarvan, zodat deze 100 is bij het waterniveau, en 0 is bij hoogte 100.
 
 === klasse Tile ===
 * velden
