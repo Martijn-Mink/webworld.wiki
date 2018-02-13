@@ -54,7 +54,7 @@ $ mkdir /var/www/dev
 $ cd /var/www/dev
 $ git clone https://github.com/Martijn-Mink/webworld.git
 ```
-Setup MediaWiki
+===Setup MediaWiki===
 ```
 $ wget https://releases.wikimedia.org/mediawiki/1.30/mediawiki-1.30.0.tar.gz
 $ tar -xf mediawiki-1.30.0.tar.gz  # x for extract, f for from file
