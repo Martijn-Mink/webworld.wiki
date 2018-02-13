@@ -75,6 +75,23 @@ $ sudo python get-pip.py
 $ sudo pip install requests
 ```
 
+=== Setup Jenkins ===
+We follow [https://www.digitalocean.com/community/tutorials/how-to-install-jenkins-on-ubuntu-16-04 these instructions].
+```
+$ wget -q -O - https://pkg.jenkins.io/debian/jenkins-ci.org.key | sudo apt-key add -
+$ echo deb https://pkg.jenkins.io/debian-stable binary/ | sudo tee /etc/apt/sources.list.d/jenkins.list
+$ sudo apt update
+$ sudo apt install jenkins
+$ sudo systemctl start jenkins
+$ sudo systemctl status jenkins
+$ sudo ufw allow 8080
+$ sudo ufw status
+```
+Finally, go to http://ip_address_or_domain_name:8080 to configure jenkins.
+
+
+
+
 ==  Security ==
 ===  How to automatically upgrade the server ===
 
