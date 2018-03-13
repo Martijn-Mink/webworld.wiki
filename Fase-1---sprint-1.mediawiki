@@ -1,7 +1,7 @@
 == Resultaten ==
 * Implementatie van een wereld die bestaat uit een 2d array van tegels met de eigenschappen hoogte en voedingswaarde. De 'hoogtekaarten' worden gegenereerd door de [https://pypi.python.org/pypi/noise/ python noise module]. De wereld heeft ook een waterniveau dat bepaalt welke tegels onder water liggen.
 
-* Visualisatie van de wereld op de wiki, door middel van verschillende landkaarten. Water wordt blauw gekleurd en land door hoogte of voedingswaarde. Daarnaast een landkaart waarin beide grootheden gecombineerd worden, bijvoorbeeld licht en donker wordt bepaald door hoogte en de kleur door voedingswaarde [Niet gedaan, visualisatie is ok met alleen hoogte].
+* Visualisatie van de wereld op de wiki, door middel van verschillende landkaarten. Water wordt blauw gekleurd en land door hoogte of voedingswaarde. Daarnaast een landkaart waarin beide grootheden gecombineerd worden, bijvoorbeeld licht en donker wordt bepaald door hoogte en de kleur door voedingswaarde (Niet gedaan, visualisatie is ok met alleen hoogte).
 
 * Simpele tool met een GUI die lokaal draait om het effect van map grootte en de generatieparameters te exploreren, bijvoorbeeld grootte van de wereld, hoogte van water, en voedingswaarde van het land.
 
