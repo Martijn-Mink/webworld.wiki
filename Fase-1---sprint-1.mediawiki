@@ -23,11 +23,11 @@
 * velden
 ** 2d array van tegels, de index in de array bepaalt de x en y coördinaat
 ** waterniveau
-* functies
+* functies ('''In functie met een argument om ofwel de hoogte ofwel de food te kiezen''')
 ** def give_height_map(): geef hoogte kaart als numpy array
 ** def give_food_map(): geef voedingswaarde kaart als numpy array
 ** def __init__(height_map, water_level): constructor
-* De hoogtes hebben waardes tussen 0 en 100, de bijbehorende voedingswaarde is de inverse daarvan, zodat deze 100 is bij het waterniveau, en 0 is bij hoogte 100.
+* De hoogtes hebben waardes tussen 0 en 100, de bijbehorende voedingswaarde is de inverse daarvan, zodat deze 100 is bij het waterniveau, en 0 is bij hoogte 100. ('''Huidige implementatie heeft waardes tussen 0 en 1''').
 
 === klasse Tile ===
 * velden
