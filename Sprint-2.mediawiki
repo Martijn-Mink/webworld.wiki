@@ -1,1 +1,5 @@
 == Resultaten == 
+
+We maken een aantal hoofdsteden ergens op de wereld. Elke hoofdstad heeft een invloedsgebied. De invloed van de stad op een bepaalde tegen wordt bepaald door
+* De kracht van de stad
+* De afstand tot de stad
