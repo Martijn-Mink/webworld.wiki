@@ -1,4 +1,19 @@
+== Status voor de sprint ==
+
+In de vorige sprint hebben functionaliteit gemaakt om een wereld te genereren, en deze naar de wiki up te loaden. Deze wereld bestond alleen nog uit een hoogte kaarte.
+
 == Resultaten == 
+
+* Een voedselwaarde voor elke tile. Deze hangt af van de afstand tot de zee, en de hoogte.
+* Een functie die kastelen over de wereld verdeelt. De kastelen bevinden zich op lokale maxima van de voedselmap, en staan niet dicht bij elkaar.
+* Elk kasteel heeft een invloedsgebied. We maken een proces waarbij die invloedsgebieden groeien in de tijd. Ze beginnen als alleen de tile van elk kasteel, en elke tijdstap groeit het gebied. Deze gebieden mogen elkaar niet overlappen. Uiteindelijk is het land verdeeld over de invloedsgebieden van de kastelen. Er kunnen ook gebieden overblijven die niet onder invloed staan van een kasteel. We maken een animatie die dit proces laat zien.
+
+
+
+
+
+
+
 
 We maken een aantal hoofdsteden ergens op de wereld. Elke hoofdstad heeft een invloedsgebied. De invloed van de stad op een bepaalde tegen wordt bepaald door
 * De kracht van de stad
